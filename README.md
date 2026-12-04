@@ -6,7 +6,7 @@ I am transitioning from language education into technology while studying Artifi
 
 ## What I build
 
-- **ClinicsAI** - a multi-tenant conversational automation project for clinic operations.
+- **[ClinicsAI](https://github.com/nascimentonatanysantos-ops/clinicsai-automation-case-study)** — a multi-tenant automation micro-SaaS for clinics, with WhatsApp reception, appointments, reminders and configurable follow-ups.
 - OAuth integrations with Google Calendar and Google Drive.
 - Projects and prototypes using RAG, embeddings and vector databases.
 - AI agents for study and personal finance workflows.
@@ -17,7 +17,7 @@ I am transitioning from language education into technology while studying Artifi
 
 `Inbound message → normalization → classification → media processing → AI routing → RPC-based appointment operations or human handoff`
 
-The project includes n8n workflows, REST APIs, webhooks, Supabase/PostgreSQL, OpenAI, WhatsApp integration, message IDs, retry handling, tenant isolation and RPC-based database operations. It is currently under technical validation.
+The project includes n8n workflows, REST APIs, webhooks, Supabase/PostgreSQL, OpenAI, WhatsApp integration, message IDs, retry handling, tenant isolation and RPC-based database operations. Integrated tests covered human handoff and resumption on WhatsApp, silence during human control, and follow-up cancellation after an appointment.
 
 ## Tools and technologies
 
