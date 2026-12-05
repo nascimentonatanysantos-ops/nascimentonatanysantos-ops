@@ -4,6 +4,8 @@
 
 I am transitioning from language education into technology while studying Artificial Intelligence at UNICID. I learn by building real workflows and documenting what I understand, what is still under validation and what I am improving.
 
+[View my portfolio](https://heavenly-licorice-9b6.notion.site/Natany-Santos-AI-Automation-Developer-42d070f585b381e69c56e752c8674805)
+
 ## What I build
 
 - **[ClinicsAI](https://github.com/nascimentonatanysantos-ops/clinicsai-automation-case-study)** — a multi-tenant automation micro-SaaS for clinics, with WhatsApp reception, appointments, reminders and configurable follow-ups.
